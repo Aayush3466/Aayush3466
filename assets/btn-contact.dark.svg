@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 44" width="150" height="44" role="img" aria-label="Get in touch">
+<rect x=".5" y=".5" width="149" height="43" rx="11" fill="#22201C" stroke="#34302C"/>
+<text x="20" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="650" letter-spacing="-.1" fill="#F5F4EF">Get in touch</text>
+<path d="M116 22H128M123 16.6 128.6 22l-5.6 5.4" fill="none" stroke="#F5F4EF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

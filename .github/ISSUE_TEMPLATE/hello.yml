@@ -1,0 +1,33 @@
+name: Get in touch
+description: A role, a project, a question about LetRelay, or a code review. Public, so keep private details out.
+title: "[hello] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reaching out. Issues on this repository are **public**: please don't paste anything private
+        (contracts, internal URLs, credentials). A handle or link is a fine way to tell me how to reach you.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this about?
+      options:
+        - A role or contract
+        - A project or collaboration
+        - LetRelay (question or feedback)
+        - Code review or a technical question
+        - Just saying hello
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Message
+      description: The more concrete the better: what you need, by when, and what good looks like.
+    validations:
+      required: true
+  - type: input
+    id: reach
+    attributes:
+      label: Best way to reach you (optional)
+      description: A profile or handle you're happy to share publicly.

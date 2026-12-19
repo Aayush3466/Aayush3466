@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 176" width="1000" height="176" role="img" aria-labelledby="t d">
+<title id="t">LetRelay by the numbers</title>
+<desc id="d">160 SQL migrations, 1,982 automated tests passing, 150 tenant-isolation checks, 500+ commits in 16 weeks.</desc>
+<defs>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#3B3529" flood-opacity="0.14"/></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .9 0"/></filter><clipPath id="frame"><rect width="1000" height="176" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1000" height="176" fill="#FBFAF7"/><rect width="1000" height="176" rx="0" filter="url(#grain)" opacity="0.06" style="mix-blend-mode:multiply"/>
+    <rect x="40" y="34" width="28" height="3" rx="1.5" fill="#E8472B"/>
+    <text x="39" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="650" letter-spacing="-1.6" fill="#1A1917">160</text>
+    <text x="40" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#47443D">SQL migrations</text>
+    <text x="40" y="130" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#A9A59B">applied before dependent code</text><path d="M276.3 36V128" stroke="#E3DFD5"/>
+    <rect x="283.3" y="34" width="28" height="3" rx="1.5" fill="#D98E0B"/>
+    <text x="282.3" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="650" letter-spacing="-1.6" fill="#1A1917">1,982</text>
+    <text x="283.3" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#47443D">automated tests passing</text>
+    <text x="283.3" y="130" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#A9A59B">vitest, last run 18 Dec 2026</text><path d="M519.6 36V128" stroke="#E3DFD5"/>
+    <rect x="526.6" y="34" width="28" height="3" rx="1.5" fill="#16A34A"/>
+    <text x="525.6" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="650" letter-spacing="-1.6" fill="#1A1917">150</text>
+    <text x="526.6" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#47443D">isolation checks</text>
+    <text x="526.6" y="130" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#A9A59B">run after every migration</text><path d="M762.9000000000001 36V128" stroke="#E3DFD5"/>
+    <rect x="769.9000000000001" y="34" width="28" height="3" rx="1.5" fill="#2F7DE1"/>
+    <text x="768.9000000000001" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="650" letter-spacing="-1.6" fill="#1A1917">500+</text>
+    <text x="769.9000000000001" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#47443D">commits</text>
+    <text x="769.9000000000001" y="130" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#A9A59B">in 16 weeks, since 30 Aug 2026</text><text x="40" y="160" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#A9A59B">LetRelay, main branch, Dec 2026. The repository is private; the numbers are not.</text></g>
+<rect x=".5" y=".5" width="999" height="175" rx="19.5" fill="none" stroke="#E3DFD5"/>
+</svg>
