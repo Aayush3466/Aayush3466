@@ -52,15 +52,15 @@ What I care about most is the part users never see: authorization that lives in 
 ## How it's built
 
 ```mermaid
-flowchart LR
-  U([Requester]) --> N["Next.js 16<br/>App Router"]
-  N -->|"validated with Zod"| H["Route handler<br/>or server action"]
-  H --> DB[("Postgres<br/>row-level security")]
-  H -. "suggest only" .-> AI["Gemini Flash"]
-  AI -. "if it fails, the request<br/>still saves" .-> DB
-  DB --> Q["SLA queue<br/>realtime"]
-  DB --> A["Analytics<br/>plain SQL"]
-  A -->|"numbers"| AI2["Gemini narrates"]
+flowchart TB
+  U(["Requester submits"]) --> N["Next.js 16, App Router"]
+  N -->|"Zod at the boundary"| H["Route handler or server action"]
+  H -->|"row-level security decides"| DB[("Postgres")]
+  H -.->|"suggest only"| AI["Gemini Flash"]
+  AI -.->|"if it fails, the request still saves"| DB
+  DB --> Q["SLA queue, realtime"]
+  DB --> A["Analytics: plain SQL"]
+  A -->|"numbers in, words out"| G["Gemini narrates"]
 ```
 
 1. **The database decides; the UI only hides.** Every table has row-level security and roles are enforced in policies. Buttons disappear to match, but they are never the lock.
