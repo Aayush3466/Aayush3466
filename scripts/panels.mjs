@@ -1,11 +1,11 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { ROOT, SANS, MONO, THEMES, esc, anim, logo, mark, frame } from "./lib.mjs";
+import { ROOT, SANS, MONO, THEMES, esc, anim, logo, mark, frame, wrapText } from "./lib.mjs";
 
 // ---------------------------------------------------------------------------------------------------
 // Toolbox: the things I actually ship with, official logos, four columns.
 // ---------------------------------------------------------------------------------------------------
-const COLUMNS = [
+export const COLUMNS = [
   { h: "LANGUAGES", items: [["typescript", "TypeScript"], ["javascript", "JavaScript"], ["python", "Python"], [null, "SQL", "SQL"], ["html5", "HTML5"], ["css3", "CSS3"]] },
   { h: "FRONT END", items: [["react", "React"], ["nextdotjs", "Next.js"], ["tailwindcss", "Tailwind CSS"], [null, "shadcn/ui", "ui"], ["framer", "Framer Motion"], ["leaflet", "Leaflet"]] },
   { h: "BACK END AND DATA", items: [["nodedotjs", "Node.js"], ["postgresql", "PostgreSQL"], ["supabase", "Supabase"], ["zod", "Zod"], ["googlegemini", "Gemini API"], ["resend", "Resend"]] },
@@ -47,7 +47,7 @@ export function stack(theme) {
 // ---------------------------------------------------------------------------------------------------
 // Featured product: three real screens crossfading inside a browser frame.
 // ---------------------------------------------------------------------------------------------------
-const SLIDES = [
+export const SLIDES = [
   { img: "lab", n: "01", title: "Research labs", text: "Members, weekly updates and milestones in one place, so a supervisor sees where a lab is stuck without chasing anyone." },
   { img: "tasks", n: "02", title: "Tasks and requests", text: "Assign work, drag it across the board. People only see what involves them, enforced by Postgres policies, not by the UI." },
   { img: "tools", n: "03", title: "Free tools", text: "100+ tools that run entirely in the browser: no sign-up, no watermark, and files never leave the device." },
@@ -107,17 +107,19 @@ export function work(theme, { animated = true } = {}) {
 // ---------------------------------------------------------------------------------------------------
 // Numbers
 // ---------------------------------------------------------------------------------------------------
+export const NUMS = [
+    ["160", "SQL migrations", "applied before dependent code"],
+    ["1,982", "automated tests passing", "vitest, last run 18 Dec 2026"],
+    ["150", "isolation checks", "run after every migration"],
+    ["500+", "commits", "in 16 weeks, since 30 Aug 2026"],
+];
+
 export function numbers(theme) {
   const k = THEMES[theme];
   const W = 1000;
   const H = 176;
   const accents = theme === "dark" ? [k.accent, "#F5B84A", "#4ADE80", "#5BA8FF"] : [k.accent, "#D98E0B", "#16A34A", "#2F7DE1"];
-  const items = [
-    ["160", "SQL migrations", "applied before dependent code"],
-    ["1,982", "automated tests passing", "vitest, last run 18 Dec 2026"],
-    ["150", "isolation checks", "run after every migration"],
-    ["500+", "commits", "in 16 weeks, since 30 Aug 2026"],
-  ];
+  const items = NUMS;
   const cw = 230;
   const cols = items
     .map(([n, label, foot], i) => {
@@ -169,31 +171,78 @@ export const CARDS = [
   },
 ];
 
-export function card(theme, c) {
-  const k = THEMES[theme];
-  const W = 488;
-  const H = 184;
-  let x = 28;
-  const tech = c.tech
-    .map(([slug, label]) => {
-      const w = label.length * 6.9 + (slug ? 24 : 14);
-      const s = `${slug ? logo(slug, x, H - 41, 14, k) : `<circle cx="${x + 4}" cy="${H - 34}" r="3" fill="${k.accent}"/>`}<text x="${x + (slug ? 21 : 13)}" y="${H - 30}" font-family="${MONO}" font-size="11.5" fill="${k.dim}">${esc(label)}</text>`;
-      x += w + 14;
-      return s;
-    })
-    .join("");
+// One card, drawn at (x0, y0) inside a combined grid. Returns the markup and its height.
+function cardG(k, c, x0, y0, W, mobile) {
+  const lines = mobile ? wrapText(c.lines.join(" "), 44, 4) : c.lines;
+  const step = mobile ? 20 : 22;
+  const descY = y0 + 84;
+  const lastY = descY + (lines.length - 1) * step;
+  const divY = lastY + 16;
+  const chipTop = divY + 21;
   const live = c.status[0] === "live";
   const sw = c.status[1].length * 6.9 + 34;
-  const status = `<rect x="${W - 28 - sw}" y="26" width="${sw}" height="24" rx="12" fill="none" stroke="${k.line}"/>${live ? `<circle cx="${W - 28 - sw + 14}" cy="38" r="3.4" fill="${k.ok}"/>` : `<g transform="translate(${W - 28 - sw + 9} 32)" fill="none" stroke="${k.dim}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3.6 2.2 1 6l2.6 3.8M8.4 2.2 11 6 8.4 9.8"/></g>`}<text x="${W - 28 - sw + (live ? 24 : 26)}" y="42.2" font-family="${MONO}" font-size="11" fill="${k.dim}">${c.status[1]}</text>`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="t d">
-<title id="t">${esc(c.name)}</title><desc id="d">${esc(c.lines.join(" "))}</desc>
-<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="16" fill="${k.panel}" stroke="${k.line}"/>
-<rect x="28" y="28" width="9" height="9" rx="2.4" fill="${k.accent}"/>
-<text x="46" y="44" font-family="${SANS}" font-size="19" font-weight="650" letter-spacing="-.3" fill="${k.fg}">${esc(c.name)}</text>
+  const sx = x0 + W - 28 - sw;
+  let x = x0 + 28;
+  let row = 0;
+  const chips = c.tech
+    .map(([slug, label]) => {
+      const w = label.length * 6.9 + (slug ? 24 : 14);
+      if (x + w > x0 + W - 28) {
+        x = x0 + 28;
+        row += 1;
+      }
+      const cy = chipTop + row * 26;
+      const out = `${slug ? logo(slug, x, cy, 14, k) : `<circle cx="${x + 4}" cy="${cy + 7}" r="3" fill="${k.accent}"/>`}<text x="${x + (slug ? 21 : 13)}" y="${cy + 11}" font-family="${MONO}" font-size="11.5" fill="${k.dim}">${esc(label)}</text>`;
+      x += w + 14;
+      return out;
+    })
+    .join("");
+  const H = Math.ceil(chipTop + (row + 1) * 26 + 14 - y0);
+  const status = `<rect x="${sx}" y="${y0 + 26}" width="${sw}" height="24" rx="12" fill="none" stroke="${k.line}"/>${live ? `<circle cx="${sx + 14}" cy="${y0 + 38}" r="3.4" fill="${k.ok}"/>` : `<g transform="translate(${sx + 9} ${y0 + 32})" fill="none" stroke="${k.dim}" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3.6 2.2 1 6l2.6 3.8M8.4 2.2 11 6 8.4 9.8"/></g>`}<text x="${sx + (live ? 24 : 26)}" y="${y0 + 42.2}" font-family="${MONO}" font-size="11" fill="${k.dim}">${c.status[1]}</text>`;
+  const g = `<rect x="${x0 + 0.5}" y="${y0 + 0.5}" width="${W - 1}" height="${H - 1}" rx="16" fill="${k.panel}" stroke="${k.line}"/>
+<rect x="${x0 + 28}" y="${y0 + 28}" width="9" height="9" rx="2.4" fill="${k.accent}"/>
+<text x="${x0 + 46}" y="${y0 + 44}" font-family="${SANS}" font-size="19" font-weight="650" letter-spacing="-.3" fill="${k.fg}">${esc(c.name)}</text>
 ${status}
-<text font-family="${SANS}" font-size="13.5" fill="${k.dim}"><tspan x="28" y="84">${esc(c.lines[0])}</tspan><tspan x="28" y="106">${esc(c.lines[1])}</tspan></text>
-<path d="M28 ${H - 62.5}H${W - 28}" stroke="${k.line}"/>
-${tech}
+<text font-family="${SANS}" font-size="${mobile ? 13 : 13.5}" fill="${k.dim}">${lines.map((l, i) => `<tspan x="${x0 + 28}" y="${descY + i * step}">${esc(l)}</tspan>`).join("")}</text>
+<path d="M${x0 + 28} ${divY + 0.5}H${x0 + W - 28}" stroke="${k.line}"/>
+${chips}`;
+  return { g, H };
+}
+
+// All four projects as one transparent image: a 2x2 grid on desktop, a single column on phones.
+export function projects(theme, { mobile = false } = {}) {
+  const k = THEMES[theme];
+  let body = "";
+  let W;
+  let Ht;
+  if (!mobile) {
+    W = 1000;
+    const cw = 488;
+    let y = 0;
+    for (let r = 0; r < CARDS.length; r += 2) {
+      let rowH = 0;
+      for (let c = 0; c < 2 && r + c < CARDS.length; c++) {
+        const { g, H } = cardG(k, CARDS[r + c], c * (cw + 24), y, cw, false);
+        body += g;
+        rowH = Math.max(rowH, H);
+      }
+      y += rowH + 24;
+    }
+    Ht = y - 24;
+  } else {
+    W = 360;
+    let y = 0;
+    for (const c of CARDS) {
+      const { g, H } = cardG(k, c, 0, y, W, true);
+      body += g;
+      y += H + 14;
+    }
+    Ht = y - 14;
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${Ht}" width="${W}" height="${Ht}" role="img" aria-labelledby="t d">
+<title id="t">Selected work</title>
+<desc id="d">${esc(CARDS.map((c) => `${c.name}: ${c.lines.join(" ")} (${c.tech.map((t) => t[1]).join(", ")}).`).join(" "))}</desc>
+${body}
 </svg>
 `;
 }

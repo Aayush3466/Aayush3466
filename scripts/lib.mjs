@@ -72,6 +72,24 @@ export function logo(slug, x, y, size, k) {
 }
 export const iconTitle = (slug) => ICONS[slug].title;
 
+// greedy word wrap for SVG text (no auto-wrap there); `max` is characters per line
+export function wrapText(text, max, maxLines = 9) {
+  const out = [];
+  let cur = "";
+  for (const w of text.split(" ")) {
+    if (cur && (cur + " " + w).length > max) {
+      out.push(cur);
+      cur = w;
+    } else cur = cur ? cur + " " + w : w;
+  }
+  if (cur) out.push(cur);
+  if (out.length > maxLines) {
+    out.length = maxLines;
+    out[maxLines - 1] = out[maxLines - 1].replace(/\s*\S*$/, "") + "...";
+  }
+  return out;
+}
+
 // the LetRelay mark in a single colour (32 x 32 grid, from brand/icon-only-512.svg)
 export const mark = (x, y, size, color) =>
   `<g transform="translate(${x} ${y}) scale(${size / 32})" fill="none" stroke="${color}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10.5 12.5 16 7 21.5" opacity=".5"/><path d="M13.5 10.5 19 16l-5.5 5.5"/><circle cx="24.6" cy="16" r="2.7" fill="${color}" stroke="none"/></g>`;

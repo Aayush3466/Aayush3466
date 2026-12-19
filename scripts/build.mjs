@@ -4,7 +4,8 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { ROOT } from "./lib.mjs";
 import { hero } from "./hero.mjs";
-import { stack, work, numbers, card, CARDS, button, BUTTONS } from "./panels.mjs";
+import { stack, work, numbers, projects, button, BUTTONS } from "./panels.mjs";
+import { heroM, stackM, numbersM, workM } from "./mobile.mjs";
 
 const out = (name, svg) => {
   mkdirSync(join(ROOT, "assets"), { recursive: true });
@@ -19,6 +20,12 @@ for (const theme of ["dark", "light"]) {
   out(`work.${theme}.svg`, work(theme, { animated: true }));
   out(`work.still.${theme}.svg`, work(theme, { animated: false }));
   out(`numbers.${theme}.svg`, numbers(theme));
-  for (const c of CARDS) out(`card-${c.id}.${theme}.svg`, card(theme, c));
+  out(`projects.${theme}.svg`, projects(theme));
+  out(`hero.m.${theme}.svg`, heroM(theme));
+  out(`stack.m.${theme}.svg`, stackM(theme));
+  out(`work.m.${theme}.svg`, workM(theme, { animated: true }));
+  out(`work.m.still.${theme}.svg`, workM(theme, { animated: false }));
+  out(`numbers.m.${theme}.svg`, numbersM(theme));
+  out(`projects.m.${theme}.svg`, projects(theme, { mobile: true }));
   for (const b of BUTTONS) out(`btn-${b.id}.${theme}.svg`, button(theme, b));
 }

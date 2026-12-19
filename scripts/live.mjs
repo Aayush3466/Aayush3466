@@ -5,7 +5,7 @@
 // so an outage never shows up on this profile as a false "down".
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { ROOT, SANS, MONO, THEMES, esc, anim, frame } from "./lib.mjs";
+import { ROOT, SANS, MONO, THEMES, esc, anim, frame, wrapText } from "./lib.mjs";
 
 const SITE = "https://www.letrelay.com";
 const UA = "Aayush3466-profile-sync (+https://github.com/Aayush3466/Aayush3466)";
@@ -90,6 +90,35 @@ function strip(theme) {
   });
 }
 
+function stripM(theme) {
+  const k = THEMES[theme];
+  const latest = posts[0];
+  const lines = wrapText(latest.title, 34, 3);
+  const dateY = 232 + (lines.length - 1) * 21 + 24;
+  const H = dateY + 24;
+  const inner = `
+  <circle cx="30" cy="36" r="4" fill="${k.ok}"/>
+  <circle cx="30" cy="36" r="4" fill="none" stroke="${k.ok}" stroke-width="1.5" opacity="0">${anim("r", [[0, 4], [2.6, 12]], { dur: 2.6 })}${anim("opacity", [[0, 0.8], [2.6, 0]], { dur: 2.6 })}</circle>
+  <text x="44" y="40" font-family="${MONO}" font-size="11" letter-spacing="2.2" fill="${k.dim}">LIVE FROM LETRELAY.COM</text>
+  <text x="24" y="74" font-family="${SANS}" font-size="14" fill="${k.mid}">Last seen up <tspan font-weight="650" fill="${k.fg}">${today}</tspan></text>
+  <path d="M24 94.5H336" stroke="${k.line}"/>
+  <text x="24" y="146" font-family="${SANS}" font-size="42" font-weight="650" letter-spacing="-1.4" fill="${k.fg}">${tools}</text>
+  <text x="25" y="166" font-family="${MONO}" font-size="11" fill="${k.dim}">tool pages</text>
+  <text x="196" y="146" font-family="${SANS}" font-size="42" font-weight="650" letter-spacing="-1.4" fill="${k.fg}">${articles}</text>
+  <text x="197" y="166" font-family="${MONO}" font-size="11" fill="${k.dim}">articles</text>
+  <path d="M24 188.5H336" stroke="${k.line}"/>
+  <rect x="24" y="200" width="8" height="8" rx="2" fill="${k.accent}"/>
+  <text x="40" y="208" font-family="${MONO}" font-size="11" letter-spacing="2.2" fill="${k.dim}">LATEST ARTICLE</text>
+  <text font-family="${SANS}" font-size="15" font-weight="600" fill="${k.fg}">${lines.map((l, i) => `<tspan x="24" y="${232 + i * 21}">${esc(l)}</tspan>`).join("")}</text>
+  <text x="24" y="${dateY}" font-family="${MONO}" font-size="11" fill="${k.faint}">${fmt(latest.date)}</text>`;
+  return frame(360, H, k, inner, "", {
+    title: "Live from letrelay.com",
+    desc: `Last seen up ${today}. ${tools} tool pages, ${articles} articles. Latest article: ${latest.title}.`,
+  });
+}
+
+writeFileSync(join(ROOT, "assets", "live.m.dark.svg"), stripM("dark"));
+writeFileSync(join(ROOT, "assets", "live.m.light.svg"), stripM("light"));
 writeFileSync(join(ROOT, "assets", "live.dark.svg"), strip("dark"));
 writeFileSync(join(ROOT, "assets", "live.light.svg"), strip("light"));
 
