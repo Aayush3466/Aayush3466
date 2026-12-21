@@ -107,9 +107,9 @@ flowchart TB
 Recent writing on the [LetRelay blog](https://www.letrelay.com/blog):
 
 <!--LATEST:START-->
-- [PhD Viva Preparation: Common Questions and a Checklist](https://www.letrelay.com/blog/viva-preparation-questions) <sub>4 Dec 2026</sub>
-- [Thesis Defense Presentation: Structure, Template and Tips](https://www.letrelay.com/blog/thesis-defense-presentation) <sub>4 Dec 2026</sub>
-- [Synthesis Matrix for a Literature Review: Template and Example](https://www.letrelay.com/blog/synthesis-matrix-literature-review) <sub>4 Dec 2026</sub>
+- [Why Are Images Saved as WebP? And How to Get JPG Back](https://www.letrelay.com/blog/why-images-save-as-webp) <sub>21 Dec 2026</sub>
+- [Turn a Long Video into Shorts: A Free Workflow With Captions](https://www.letrelay.com/blog/turn-long-video-into-shorts) <sub>21 Dec 2026</sub>
+- [Transcribe a Zoom Recording: Find the File, Get the Text](https://www.letrelay.com/blog/transcribe-zoom-recording) <sub>21 Dec 2026</sub>
 <!--LATEST:END-->
 
 ## Get in touch
