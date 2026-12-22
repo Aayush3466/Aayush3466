@@ -107,9 +107,9 @@ flowchart TB
 Recent writing on the [LetRelay blog](https://www.letrelay.com/blog):
 
 <!--LATEST:START-->
-- [Why Are Images Saved as WebP? And How to Get JPG Back](https://www.letrelay.com/blog/why-images-save-as-webp) <sub>21 Dec 2026</sub>
-- [Turn a Long Video into Shorts: A Free Workflow With Captions](https://www.letrelay.com/blog/turn-long-video-into-shorts) <sub>21 Dec 2026</sub>
-- [Transcribe a Zoom Recording: Find the File, Get the Text](https://www.letrelay.com/blog/transcribe-zoom-recording) <sub>21 Dec 2026</sub>
+- [Free Otter AI Alternative: Unlimited Transcription, No Upload](https://www.letrelay.com/blog/otter-ai-alternative-free) <sub>21 Dec 2026</sub>
+- [Free Opus Clip Alternative: No Watermark, No Credits, No Upload](https://www.letrelay.com/blog/opus-clip-alternative-free) <sub>21 Dec 2026</sub>
+- [iLovePDF Alternative That Never Uploads Your Files (Free)](https://www.letrelay.com/blog/ilovepdf-alternative-no-upload) <sub>21 Dec 2026</sub>
 <!--LATEST:END-->
 
 ## Get in touch
