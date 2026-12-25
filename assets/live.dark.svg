@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 132" width="1000" height="132" role="img" aria-labelledby="t d">
 <title id="t">Live from letrelay.com</title>
-<desc id="d">Last seen up 24 Dec 2026. 116 tool pages, 147 articles. Latest article: Free Otter AI Alternative: Unlimited Transcription, No Upload.</desc>
+<desc id="d">Last seen up 25 Dec 2026. 119 tool pages, 151 articles. Latest article: remove.bg Alternative: Free, Full Size, No Account (2026).</desc>
 <defs>
   <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity="0.45"/></filter>
   <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .9 0"/></filter><clipPath id="frame"><rect width="1000" height="132" rx="20"/></clipPath></defs>
@@ -9,18 +9,18 @@
   <circle cx="44" cy="42" r="4" fill="none" stroke="#4ADE80" stroke-width="1.5" opacity="0"><animate attributeName="r" values="4;12" keyTimes="0;1" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" keyTimes="0;1" dur="2.6s" repeatCount="indefinite"/></circle>
   <text x="58" y="46" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2.2" fill="#A8A29A">LIVE FROM LETRELAY.COM</text>
   <text x="40" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#D2CEC4">Last seen up</text>
-  <text x="40" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="650" fill="#F5F4EF">24 Dec 2026</text>
+  <text x="40" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="650" fill="#F5F4EF">25 Dec 2026</text>
 
   <path d="M276 30V102" stroke="#34302C"/>
-  <text x="304" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="650" letter-spacing="-1.4" fill="#F5F4EF">116</text>
+  <text x="304" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="650" letter-spacing="-1.4" fill="#F5F4EF">119</text>
   <text x="305" y="106" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#A8A29A">tool pages</text>
-  <text x="438" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="650" letter-spacing="-1.4" fill="#F5F4EF">147</text>
+  <text x="438" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="650" letter-spacing="-1.4" fill="#F5F4EF">151</text>
   <text x="439" y="106" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#A8A29A">articles</text>
 
   <path d="M548 30V102" stroke="#34302C"/>
   <rect x="574" y="36" width="8" height="8" rx="2" fill="#FF6B4A"/>
   <text x="590" y="44" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2.2" fill="#A8A29A">LATEST ARTICLE</text>
-  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#F5F4EF"><tspan x="574" y="68">Free Otter AI Alternative: Unlimited</tspan><tspan x="574" y="88">Transcription, No Upload</tspan></text>
-  <text x="574" y="114" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#736E66">21 Dec 2026</text></g>
+  <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#F5F4EF"><tspan x="574" y="68">remove.bg Alternative: Free, Full Size,</tspan><tspan x="574" y="88">No Account (2026)</tspan></text>
+  <text x="574" y="114" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#736E66">24 Dec 2026</text></g>
 <rect x=".5" y=".5" width="999" height="131" rx="19.5" fill="none" stroke="#34302C"/>
 </svg>

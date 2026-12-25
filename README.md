@@ -107,9 +107,9 @@ flowchart TB
 Recent writing on the [LetRelay blog](https://www.letrelay.com/blog):
 
 <!--LATEST:START-->
-- [Free Otter AI Alternative: Unlimited Transcription, No Upload](https://www.letrelay.com/blog/otter-ai-alternative-free) <sub>21 Dec 2026</sub>
-- [Free Opus Clip Alternative: No Watermark, No Credits, No Upload](https://www.letrelay.com/blog/opus-clip-alternative-free) <sub>21 Dec 2026</sub>
-- [iLovePDF Alternative That Never Uploads Your Files (Free)](https://www.letrelay.com/blog/ilovepdf-alternative-no-upload) <sub>21 Dec 2026</sub>
+- [remove.bg Alternative: Free, Full Size, No Account (2026)](https://www.letrelay.com/blog/remove-bg-alternative-free) <sub>24 Dec 2026</sub>
+- [Free Instagram Carousel Maker: Seamless Slides, No Watermark](https://www.letrelay.com/blog/instagram-carousel-maker-free) <sub>24 Dec 2026</sub>
+- [How to Make Photos Look Like Film (Free, in Your Browser)](https://www.letrelay.com/blog/how-to-make-photos-look-like-film) <sub>24 Dec 2026</sub>
 <!--LATEST:END-->
 
 ## Get in touch
