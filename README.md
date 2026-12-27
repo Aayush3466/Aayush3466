@@ -107,9 +107,9 @@ flowchart TB
 Recent writing on the [LetRelay blog](https://www.letrelay.com/blog):
 
 <!--LATEST:START-->
+- [PhD Interview Presentation: Free Template and Example](https://www.letrelay.com/blog/phd-interview-presentation-template) <sub>27 Dec 2026</sub>
+- [ICML 2027 AI Disclosure Statement: What to Write](https://www.letrelay.com/blog/icml-2027-ai-disclosure-statement) <sub>27 Dec 2026</sub>
 - [remove.bg Alternative: Free, Full Size, No Account (2026)](https://www.letrelay.com/blog/remove-bg-alternative-free) <sub>24 Dec 2026</sub>
-- [Free Instagram Carousel Maker: Seamless Slides, No Watermark](https://www.letrelay.com/blog/instagram-carousel-maker-free) <sub>24 Dec 2026</sub>
-- [How to Make Photos Look Like Film (Free, in Your Browser)](https://www.letrelay.com/blog/how-to-make-photos-look-like-film) <sub>24 Dec 2026</sub>
 <!--LATEST:END-->
 
 ## Get in touch
