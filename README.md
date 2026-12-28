@@ -107,9 +107,9 @@ flowchart TB
 Recent writing on the [LetRelay blog](https://www.letrelay.com/blog):
 
 <!--LATEST:START-->
-- [PhD Interview Presentation: Free Template and Example](https://www.letrelay.com/blog/phd-interview-presentation-template) <sub>27 Dec 2026</sub>
-- [ICML 2027 AI Disclosure Statement: What to Write](https://www.letrelay.com/blog/icml-2027-ai-disclosure-statement) <sub>27 Dec 2026</sub>
-- [remove.bg Alternative: Free, Full Size, No Account (2026)](https://www.letrelay.com/blog/remove-bg-alternative-free) <sub>24 Dec 2026</sub>
+- [Claude and ChatGPT PDF Limits: Why Your File Won't Upload](https://www.letrelay.com/blog/pdf-wont-upload-to-claude-chatgpt) <sub>28 Dec 2026</sub>
+- [How to Download Bank Statements as CSV, Bank by Bank](https://www.letrelay.com/blog/download-bank-statements-as-csv) <sub>28 Dec 2026</sub>
+- [How Much AI Is Allowed in a PhD Thesis? 12 Policies](https://www.letrelay.com/blog/how-much-ai-is-allowed-in-a-phd-thesis) <sub>27 Dec 2026</sub>
 <!--LATEST:END-->
 
 ## Get in touch
