@@ -107,9 +107,9 @@ flowchart TB
 Recent writing on the [LetRelay blog](https://www.letrelay.com/blog):
 
 <!--LATEST:START-->
-- [Clipping Campaigns Compared: Pay, Caps and Minimum Views](https://www.letrelay.com/blog/clipping-campaigns-compared) <sub>29 Dec 2026</sub>
-- [Failed Your Qualifying Exam? What 15 PhD Programmes Do](https://www.letrelay.com/blog/failed-qualifying-exam) <sub>29 Dec 2026</sub>
-- [AI Disclosure Statement Examples: Papers, Theses, Essays](https://www.letrelay.com/blog/ai-disclosure-statement-examples) <sub>28 Dec 2026</sub>
+- [Verbatim Transcription: Examples of All Four Types](https://www.letrelay.com/blog/verbatim-transcription-examples) <sub>30 Dec 2026</sub>
+- [PRISMA Flow Diagram Template: Fill In the Numbers (PowerPoint)](https://www.letrelay.com/blog/prisma-flow-diagram-template) <sub>30 Dec 2026</sub>
+- [PhD by Publication: How Many Papers Do You Need?](https://www.letrelay.com/blog/phd-by-publication-how-many-papers) <sub>29 Dec 2026</sub>
 <!--LATEST:END-->
 
 ## Get in touch
