@@ -107,9 +107,9 @@ flowchart TB
 Recent writing on the [LetRelay blog](https://www.letrelay.com/blog):
 
 <!--LATEST:START-->
-- [Verbatim Transcription: Examples of All Four Types](https://www.letrelay.com/blog/verbatim-transcription-examples) <sub>30 Dec 2026</sub>
-- [PRISMA Flow Diagram Template: Fill In the Numbers (PowerPoint)](https://www.letrelay.com/blog/prisma-flow-diagram-template) <sub>30 Dec 2026</sub>
-- [PhD by Publication: How Many Papers Do You Need?](https://www.letrelay.com/blog/phd-by-publication-how-many-papers) <sub>29 Dec 2026</sub>
+- [Clip Farming Meaning: What It Is and What Platforms Allow](https://www.letrelay.com/blog/clip-farming-meaning) <sub>31 Dec 2026</sub>
+- [Interview Transcript Format: Example and Word Template](https://www.letrelay.com/blog/interview-transcript-format-example) <sub>31 Dec 2026</sub>
+- [How to Cite AI Generated Images: APA, MLA and Chicago](https://www.letrelay.com/blog/how-to-cite-ai-generated-images) <sub>30 Dec 2026</sub>
 <!--LATEST:END-->
 
 ## Get in touch
