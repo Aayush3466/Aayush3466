@@ -107,9 +107,9 @@ flowchart TB
 Recent writing on the [LetRelay blog](https://www.letrelay.com/blog):
 
 <!--LATEST:START-->
-- [Clip Farming Meaning: What It Is and What Platforms Allow](https://www.letrelay.com/blog/clip-farming-meaning) <sub>31 Dec 2026</sub>
-- [Interview Transcript Format: Example and Word Template](https://www.letrelay.com/blog/interview-transcript-format-example) <sub>31 Dec 2026</sub>
-- [How to Cite AI Generated Images: APA, MLA and Chicago](https://www.letrelay.com/blog/how-to-cite-ai-generated-images) <sub>30 Dec 2026</sub>
+- [What Percentage of AI Is Acceptable in University Work?](https://www.letrelay.com/blog/what-percentage-of-ai-is-acceptable) <sub>1 Jan 2027</sub>
+- [How to Cite Claude in APA, MLA and Chicago (With Examples)](https://www.letrelay.com/blog/how-to-cite-claude-ai) <sub>1 Jan 2027</sub>
+- [Claude Team Plan for Scientists: Who Qualifies and How to Set Up](https://www.letrelay.com/blog/claude-team-plan-for-scientists) <sub>31 Dec 2026</sub>
 <!--LATEST:END-->
 
 ## Get in touch
