@@ -107,9 +107,9 @@ flowchart TB
 Recent writing on the [LetRelay blog](https://www.letrelay.com/blog):
 
 <!--LATEST:START-->
-- [What Percentage of AI Is Acceptable in University Work?](https://www.letrelay.com/blog/what-percentage-of-ai-is-acceptable) <sub>1 Jan 2027</sub>
-- [How to Cite Claude in APA, MLA and Chicago (With Examples)](https://www.letrelay.com/blog/how-to-cite-claude-ai) <sub>1 Jan 2027</sub>
-- [Claude Team Plan for Scientists: Who Qualifies and How to Set Up](https://www.letrelay.com/blog/claude-team-plan-for-scientists) <sub>31 Dec 2026</sub>
+- [Journal AI Policies Compared: 10 Publishers in One Table](https://www.letrelay.com/blog/journal-ai-policies-compared) <sub>2 Jan 2027</sub>
+- [Interview Guide Template for Qualitative Research](https://www.letrelay.com/blog/interview-guide-template-qualitative-research) <sub>2 Jan 2027</sub>
+- [Codebook Example for Thematic Analysis: Full Table to Copy](https://www.letrelay.com/blog/codebook-example-thematic-analysis) <sub>1 Jan 2027</sub>
 <!--LATEST:END-->
 
 ## Get in touch
